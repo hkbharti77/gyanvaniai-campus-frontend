@@ -1,0 +1,6 @@
+{
+  "name": "GyanVaniAI Campus",
+  "description": "Enterprise education management SaaS visual system and workspace for GyanVaniAI Campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
